@@ -1,4 +1,4 @@
-# 🐍 Python Projects
+#  Python Projects
 
 A collection of my Python projects, experiments, and applications built while learning and exploring Python programming, automation, computer vision, artificial intelligence.
 
